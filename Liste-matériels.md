@@ -7,6 +7,5 @@
 | Capteur Lumière   | https://www.gotronic.fr/art-module-ldr-st012-26100.htm   |
 | Moteur pas à pas   | https://www.gotronic.fr/art-moteur-24byj48-19028.htm   |
 | Module relais   | https://www.seeedstudio.com/Grove-2-Channel-Solid-State-Relay-p-3129.html   |
-| Lumiére   | Content Cell  |
-| Chauffage eau  | Content Cell  |
+| Lumiére   | https://www.amazon.fr/ALITOVE-Individual-Addressable-Flexible-Waterproof/dp/B01NAGZVXT/ref=sr_1_3?ie=UTF8&qid=1539699696&sr=8-3&keywords=Addressable+RGB+LED+Strip  |
 
