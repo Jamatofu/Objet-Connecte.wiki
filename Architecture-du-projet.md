@@ -1,0 +1,1 @@
+![](http://image.noelshack.com/fichiers/2018/43/2/1540295959-architectureglobale.jpg)
