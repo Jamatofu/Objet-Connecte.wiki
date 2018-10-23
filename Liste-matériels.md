@@ -1,5 +1,5 @@
 | Capteur / Actionneur   | Lien | Prix |
-| ------------- | ------------- |
+| ------------- | ------------- |------------- |
 | Température  | https://www.gotronic.fr/art-capteur-de-temperature-grove-101990019-23842.htm#complte_desc  | 7,90 € |
 | Electrode pH  | https://www.gotronic.fr/art-electrode-ph-asp200-2-1m-17602.htm | 38,60 € |
 | Adaptateur pH |https://www.gotronic.fr/art-adaptateur-ph-orp-1130-12112.htm   | 30,75 € |
