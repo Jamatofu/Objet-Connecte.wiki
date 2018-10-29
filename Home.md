@@ -1,8 +1,8 @@
-# AquaPlus : Aquarium connecté et amélioré
+# AquaPlus : Aquarium augmenté
 
 ![](https://nsa39.casimages.com/img/2018/10/01/181001101955722921.jpg)
 
-Vous possédez un aquarium mais vous n'êtes pas des plus attentif? Vous oubliez parfois de vous occuper de votre poisson rouge? Grâce à notre dispositif à placer sur votre aquarium, vous aurez constamment des informations sur votre aquarium! Aquaplus entretiendra les meilleures conditions de vie pour votre poisson et vous permettra également d'égayer votre aquarium avec nos jeux de lumières.
+Aquaplus est un aquarium augmenté. Il fournit tous les outils pour vous faciliter au maximum la vie! A l'aide de votre téléphone portable, vous pourrez recevoir des informations sur l'environnement de votre aquarium et le modifier à distance! De cette manière, si vous oubliez de nourrir votre poisson avant de partir, l'application vous le rappellera et vous pourrez alors nourrir votre poisson en pressant un bouton. Voici l'une des fonctionnalités que propose Aquaplus.
 
 # Membres de l'équipe
 
