@@ -7,6 +7,6 @@ Il n’existe pas d’API permettant de récolter directement des informations d
 
 # Agenda en ligne
 
-Google propose un outil permettant de définir un agenda et de pouvoir le récupérer sur un smartphone ou bien sur ordinateur.
+Google propose un outil permettant de définir un agenda et de pouvoir le récupérer sur un smartphone ou bien sur ordinateur. Nous pourrons alors placer des rappels dans l'agenda de l'utilisateur pour certains évènements : nourrir le poisson, changer l'eau de l'aquarium...
 
-[https://calendar.google.com/calendar/r?pli=1](https://calendar.google.com/calendar/r?pli=1)
+https://developers.google.com/calendar/overview
