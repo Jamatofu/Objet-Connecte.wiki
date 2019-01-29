@@ -1,6 +1,6 @@
 # Déployement de la solution
 
-**Note : ** Il serait préférable de faire le déployement sur un environnement Linux
+**Note :** Il serait préférable de faire le déployement sur un environnement Linux
 
 **1.** Cloner le dépot à l'aide la commande suivante
 
@@ -26,4 +26,4 @@ Ce script lance une instance _node-red_ s'occupant de récolter les données des
 
 `export FLASK_APP=main.py; flask run`
 
-**6.** Lancer à l'aide d'un navigateur la page web _http://127.0.0.1:5000/<idRasp>_ avec _idRasp_ ,l'id lié à la Raspberry
+**6.** Lancer à l'aide d'un navigateur la page web _http://127.0.0.1:5000/(idRasp)_ avec _idRasp_ ,l'id lié à la Raspberry
