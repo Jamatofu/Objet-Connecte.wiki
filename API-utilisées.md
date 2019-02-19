@@ -1,8 +1,8 @@
-# Informations sur l’environnement optimal des poissons
+# SMS : Twilio
 
-Il n’existe pas d’API permettant de récolter directement des informations de l’environnement d’un poisson. Cependant, il existe des sites regroupant ces informations que nous pouvons extraire. De plus, ces sites peuvent être utilisés pour proposer une description plus générale des poissons comme le type de nourriture à donner ou encore, la cohabitation avec d’autres poissons.
+Cette API permet d'envoyer des SMS à des nupméros de toutes origines. Elle nous sera utile pour contacter directement l'utilisateur de l'aquarium s'il y a une urgence avec son aquarium (plus de nourriture, niveau d'eau trop bas...).
 
-[https://www.aquaportail.com/aqua-bases-de-donnees.html ](https://www.aquaportail.com/aqua-bases-de-donnees.html )
+[https://www.twilio.com](https://www.twilio.com)
 
 
 # Agenda en ligne
