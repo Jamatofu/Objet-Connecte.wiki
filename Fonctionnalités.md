@@ -34,5 +34,5 @@ Si une des variables n’est pas dans l’intervalle défini par l’utilisateur
 
 # Configuration par un Smartphone Android
 
-le SSID et Mot De Passe peuvent être configurer via Bluetooth à l'aide d'une application mobile.
+le SSID et Mot De Passe peuvent être configurer via Bluetooth à l'aide d'une application mobile. Nous avons eu recours au projet de M. Brendan Myers (https://github.com/brendan-myers/rpi3-wifi-conf)
 
