@@ -1,17 +1,3 @@
-# Paramétrage de l’Aquaplus
-
-A l’aide d’un écran tactile, l’utilisateur pourra configurer son aquarium pour qu’il soit adapter à son poisson. Il définira un intervalle de température, de pH et de turbidité. Il définira également les dimensions de son aquarium et entrera les identifiants de son Wi-Fi.
-
-S’il le souhaite, l’utilisateur pourra choisir un environnement prédéfini et adapté à ses poissons. Pour cela, l’écran lui proposera de rechercher l’environnement à l’aide du nom de l’espèce de son poisson ou bien, en naviguant à travers une liste de poissons.
-
-Les lampes seront également paramétrables afin de sélectionner leur couleur. Pour cela, l’écran proposera une palette de couleur permettant de sélectionner précisément une couleur.
-
-Autres paramètres :
-* Email de l’utilisateur
-* Fréquence d’approvisionnement en nourriture
-* Fréquence nettoyage
-* Fréquence de rajout d’eau
-
 # Régler en temps réel la température de l’eau
 
 Il faut que la température de l’eau puisse constamment rester dans l’intervalle de température défini. Pour cela, il faut pouvoir activer un radiateur de manière automatique pour rehausser la température de l’eau. Si l’eau est trop chaude, il suffira d’attendre. 
