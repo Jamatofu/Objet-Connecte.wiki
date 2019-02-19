@@ -1,29 +1,19 @@
-# Déployement de la solution
+# Déployement du service IHM
 
-**Note :** Il serait préférable de faire le déployement sur un environnement Linux
+**Note :** Il serait préférable de faire le déployement sur un environnement Linux. Utilisation de Docker
 
 **1.** Cloner le dépot à l'aide la commande suivante
 
 `git clone https://github.com/Jamatofu/Objet-Connecte.git`
 
-**2.** Déplacez vous dans le dossier créé. Exécutez le script suivant :
+**2.** Déplacez vous dans le dossier /ihmService. Exécutez le script suivant :
 
-`python choose_node_red.py server`
+`docker build -t ihmService:latest .`
 
-Ce script va lancer une instance _node-red_ contenant les différents appels aux API externes
+Ce script crée une image Docker du service IHM.
 
-**3.** Copiez le script Python et le dossier NR_raspberry sur votre Raspberry. Assurez-vous d'avoir _node-red_ d'installé.Exécutez la commande suivante : 
+**3.** Lancer l'image dans un container. Le service sera accessible sur le port 5000 de la machine hôte. 
 
-`python choose_node_red.py rasp`
+`docker run -d -p 5000:5000 ihmService`
 
-Ce script lance une instance _node-red_ s'occupant de récolter les données des capteurs et de les renvoyer à l'orchestrateur à l'aide du protocole MQTT.
-
-**4.** A l'aide de _pip_, installez les paquets Python suivant : 
-* flask
-* flask_cors
-
-**5.** Exécutez la commande suivante dans le dossier _ihm_ :
-
-`export FLASK_APP=main.py; flask run`
-
-**6.** Lancer à l'aide d'un navigateur la page web _http://127.0.0.1:5000/(idRasp)_ avec _idRasp_ ,l'id lié à la Raspberry
+**4.** Lancer à l'aide d'un navigateur la page web _http://IP8MACHINE:5000/(idRasp)_ avec _idRasp_ ,l'id lié à la Raspberry
