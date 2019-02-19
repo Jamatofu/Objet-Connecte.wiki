@@ -16,4 +16,4 @@ Ce script crée une image Docker du service IHM.
 
 `docker run -d -p 5000:5000 ihmService`
 
-**4.** Lancer à l'aide d'un navigateur la page web _http://IP8MACHINE:5000/(idRasp)_ avec _idRasp_ ,l'id lié à la Raspberry
+**4.** Lancer à l'aide d'un navigateur la page web _http://IP_MACHINE:5000/(idRasp)_ avec _idRasp_ ,l'id lié à la Raspberry
